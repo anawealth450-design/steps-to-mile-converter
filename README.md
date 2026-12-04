@@ -24,7 +24,7 @@ Visit our website: https://stepstomileconverter.com/
 - 
 ## Website Preview
 
-![Steps to Mile Converter Calculator](calculator-screenshot.png)
+![Steps to Mile Converter Calculator]WhatsApp Image 2026-12-04 at 1.00.17 PM.jpeg
 
 
 ## Why Use Steps to Mile Converter?
