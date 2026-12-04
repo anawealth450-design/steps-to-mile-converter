@@ -1,4 +1,10 @@
 
+<p align="center">
+  <img src="logo.png" alt="Steps to Mile Converter Logo" width="180">
+</p>
+
+# Steps to Mile Converter
+
 # Steps to Mile Converter
 
 Welcome to Steps to Mile Converter, a free online calculator that helps you convert your daily steps into miles and kilometers.
@@ -15,6 +21,11 @@ Visit our website: https://stepstomileconverter.com/
 - Quick and Easy Conversions
 - Free Online Calculator
 - User-Friendly Interface
+- 
+## Website Preview
+
+![Steps to Mile Converter Calculator](calculator-screenshot.png)
+
 
 ## Why Use Steps to Mile Converter?
 
