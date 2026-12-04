@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="logo.png" alt="Steps to Mile Converter Logo" width="180">
+  <img src="stepstomile-site-icon-512.png" alt="Steps to Mile Converter Logo" width="180">
 </p>
 
 # Steps to Mile Converter
